@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+A PhD researcher at Maynooth University specialising in the application of AI and machine learning to real-time audio and MIDI processing. My research focuses on developing web-based tools for musical tuning from 12-TET to Just Intonation. I am proficient in Python and JavaScript and experienced in the full software development lifecycle, from research and development to testing.
+
+Publications:
+Just intonation and inharmonicity in struck-string interaction
+Ubimus Journal · Oct 31, 2024
+https://www.researchgate.net/publication/389055288_Proceedings_of_the_Ubiquitous_Music_Symposium_2024_UbiMus2024
+
+MIDI Adaptive Tuning Strategies by Means of AI-Based Struck-String Interaction in Ubimus
+Ubimus Journal · Aug 19, 2025
+
 <!--
 **rsu0/rsu0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
